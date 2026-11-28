@@ -1,54 +1,53 @@
 # Hi, I'm Kwesi 👋
 
-I'm a **Computer Science & Economics student at Howard University** interested in **software engineering, machine learning, data, and fintech**.
+I'm a **Computer Science & Economics** student at **Howard University** (graduating May 2027) who likes building backend systems, full-stack apps, and tools that turn data into something useful. I'm especially interested in **software engineering, machine learning, and fintech**.
 
-I enjoy building systems that turn data into useful products and exploring how technology and economics intersect.
+## 🔧 Tech Stack
 
-### 🔧 What I Work With
+**Languages:** Python · C++ · C · C# · JavaScript · TypeScript · SQL
 
-**Languages:**
-Python · C++ · JavaScript · C# · SQL · R
+**Backend & Full Stack:** .NET · React · Next.js · PostgreSQL · Prisma · REST APIs
 
-**Tools & Technologies:**
-Git · Linux · Bash · Pandas · Stata · .NET · Next.js · TypeScript · PostgreSQL · Power BI · dbt
+**Cloud & DevOps:** AWS · Azure DevOps · Docker · CI/CD · Git/GitHub · Postman · Agile
 
-**Interests:**
-Software Engineering · Machine Learning · NLP · Data Engineering · AI · Fintech
+**Data & ML:** dbt · Power BI · NLP · LLM evaluation · prompt engineering
 
-### 💻 Experience
+**Spoken:** English (native) · Spanish (C1)
 
-**Software Engineering Intern — Northern Trust**
-Worked on a bonds trading application, developing production-ready applications with **C#/.NET** and design patterns. Also worked on prompt engineering to improve AI-assisted software development.
+## 💼 Experience
 
-**Machine Learning Research Assistant — Howard University**
-Applied **NLP** to unstructured text data and researched multilingual LLM capabilities, focusing on cross-lingual performance and generalization.
+**Software Engineering Intern | Northern Trust** (Summer 2026)
+Built an abstraction layer for a bonds trading application and developed 10 REST API endpoints in .NET (C#) using design patterns. Also designed prompts that improved AI-assisted code generation for the team.
 
-**Data Engineer Intern — Stellantis**
-Built and maintained **10+ data pipelines using dbt**, analyzed 1M+ records, and developed **Power BI dashboards** to improve data visibility and support migration to production.
+**Machine Learning Research Assistant | Howard University** (2025 to 2026)
+Applied NLP to unstructured text data and evaluated the cross-lingual performance and generalization of large language models.
 
-### 🚀 Projects
+**Data Engineer Intern | Stellantis** (Summer 2025)
+Transformed and modeled 10+ data pipelines with dbt, turned 1M+ records into insights that sped up developer migration to production by 25%, and shipped 3 Power BI dashboards.
 
-**Howard NSBE Data Insights App**
-Full-stack application built with **Next.js, TypeScript, and PostgreSQL** to track event attendance and member engagement through QR check-ins, leaderboards, and role-based administration.
+## 🚀 Projects
 
-**MERN eCommerce Store**
-Full-stack eCommerce platform featuring secure authentication, dynamic cart functionality, and an admin dashboard.
+**Howard NSBE Data Insights App** | Next.js · TypeScript · PostgreSQL · LLM
+Full-stack app for Howard's NSBE chapter that tracks event attendance and member points through QR check-in with rotating event codes, a tiered leaderboard, and Excel exports. An integrated LLM analyzes attendance and engagement data to generate insights about attendees for chapter leadership. Permissions are checked against the database on every write, and all points are derived from an attendance ledger at read time so standings stay consistent.
 
-**Movie Database**
-Interactive movie database with real-time search and a responsive user interface.
+**TMDb Movie Database** | JavaScript · TMDb API
+Hand-coded from scratch: a movie discovery platform that pulls live film data from the TMDb API, with real-time search that updates as you type and a responsive UI that works on phone, tablet, and desktop.
 
-### 🎓 Education
+**Multi-Threaded Factory Simulation** | C · POSIX threads
+Concurrent producer-consumer system using semaphores and a mutex-protected circular buffer to coordinate ordered execution across multiple conveyor belts.
 
-**Howard University**
-B.S. Computer Science & Economics · Expected May 2027
-GPA: **3.7/4.0**
+## 🎓 Education
 
-Relevant coursework includes Data Structures & Algorithms, Micro/Macro Economic Theory, Linear Algebra, and Probability & Statistics.
+**Howard University** | B.S. Computer Science & Economics | Expected May 2027 | GPA: 3.7/4.0
 
-🌎 Study Abroad: UC3M — Madrid, Spain
+Relevant coursework: Data Structures & Algorithms, Operating Systems, Computer Networks, Cloud Computing, Software Engineering, AI Engineering, Theory of Computation, Linear Algebra
 
-### 📫 Connect With Me
+🌎 Study abroad: Universidad Carlos III de Madrid (UC3M), Madrid, Spain
 
-📧 **Email:** [kwesimichai1@gmail.com](mailto:kwesimichai1@gmail.com)
+Involved in NSBE, Fin-Tech Club, Venture Capital Club, Economics Society, and Chess Club
 
-I'm always interested in connecting with people working in **software engineering, AI/ML, data, and fintech**.
+## 📫 Connect
+
+📧 kwesimichai1@gmail.com
+
+Always happy to connect with people working in software engineering, AI/ML, and fintech.
